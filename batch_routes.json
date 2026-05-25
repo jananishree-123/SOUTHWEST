@@ -1,0 +1,12 @@
+[
+  {"origin": "BOS", "destination": "MDW", "dates": "next_7_days"},
+  {"origin": "DAL", "destination": "HOU", "dates": "next_7_days"},
+  {"origin": "LAS", "destination": "LAX", "dates": "next_7_days"},
+  {"origin": "DEN", "destination": "PHX", "dates": "next_7_days"},
+  {"origin": "ATL", "destination": "MCO", "dates": "next_7_days"},
+  {"origin": "BWI", "destination": "MDW", "dates": "next_7_days"},
+  {"origin": "SFO", "destination": "LAS", "dates": "next_7_days"},
+  {"origin": "SEA", "destination": "LAX", "dates": "next_7_days"},
+  {"origin": "MCO", "destination": "MDW", "dates": "next_7_days"},
+  {"origin": "HNL", "destination": "OGG", "dates": "next_7_days"}
+]
